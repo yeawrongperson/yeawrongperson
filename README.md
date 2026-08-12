@@ -27,7 +27,7 @@ A per-monitor wallpaper manager built around independent display control, slides
 - UI / UX
 - Desktop tools and utilities
 
-I usually build software around things I actually want to use — focused apps, clean interfaces, and tools that solve a specific problem without adding a bunch of unnecessary stuff.
+I usually build software around things I actually want to use - focused apps, clean interfaces, and tools that solve a specific problem without adding a bunch of unnecessary stuff.
 
 ---
 
